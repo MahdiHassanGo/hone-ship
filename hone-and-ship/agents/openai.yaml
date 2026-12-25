@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hone & Ship"
+  short_description: "Clear writing, thoughtful UI, and lean engineering"
+  default_prompt: "Use $hone-and-ship to make the smallest complete improvement and verify it in context."
