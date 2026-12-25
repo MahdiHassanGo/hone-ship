@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hone-ship.png" width="112" height="112" alt="Hone &amp; Ship icon, a paper sailboat with a pen-nib sail" />
+  <img src="hone-and-ship/assets/hone-ship.png" width="112" height="112" alt="Hone &amp; Ship icon, a paper sailboat with a pen-nib sail" />
 </p>
 
 <h1 align="center">Hone &amp; Ship</h1>
@@ -10,7 +10,19 @@ Hone & Ship helps you take a brief from the first draft to a verified result. Wh
 
 ## Install
 
-Clone the repo and copy the skill into your user-level Codex skills directory. These commands are for macOS or Linux.
+Clone the repository and copy the entire `hone-and-ship/` folder into your agent's skills directory. The skill uses the open Agent Skills format. [Agent Skills specification](https://agentskills.io/specification)
+
+| Agent | Skills directory | How to use it |
+| --- | --- | --- |
+| [Codex](https://learn.chatgpt.com/docs/build-skills) | `~/.agents/skills/` | Select `$hone-and-ship` in the composer. |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/` | Run `/hone-and-ship`. Use `.claude/skills/` for a single project. |
+| [Antigravity](https://antigravity.google/docs/skills/) | `~/.gemini/config/skills/` or the project's `.agents/skills/` | Run `/hone-and-ship`. The App and CLI also discover the shared `~/.agents/skills/` directory. |
+| [GitHub Copilot CLI](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference#skills) | `~/.agents/skills/` or the project's `.github/skills/` | Run `/hone-and-ship`. |
+| [OpenCode](https://opencode.ai/docs/skills/) | `~/.agents/skills/` or the project's `.opencode/skills/` | Ask OpenCode to use the `hone-and-ship` skill. |
+
+For other Agent Skills clients, place the folder in the client's configured skills directory. Keep `SKILL.md` and its supporting files together so the writing, design, and engineering references resolve.
+
+On macOS or Linux, install into the shared skills directory with these commands.
 
 ```sh
 git clone https://github.com/MahdiHassanGo/hone-ship.git
@@ -18,7 +30,7 @@ mkdir -p ~/.agents/skills
 cp -R hone-ship/hone-and-ship ~/.agents/skills/
 ```
 
-In Codex, type `$hone-and-ship` to select the skill.
+The shared install above also works with Antigravity App and CLI, Copilot CLI, and OpenCode. Codex reads `agents/openai.yaml` for the icon in its skill picker.
 
 ## Try it
 

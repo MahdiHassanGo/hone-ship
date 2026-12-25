@@ -1,4 +1,6 @@
 interface:
   display_name: "Hone & Ship"
   short_description: "Clear writing, thoughtful UI, and lean engineering"
+  icon_small: "./assets/hone-ship.png"
+  icon_large: "./assets/hone-ship.png"
   default_prompt: "Use $hone-and-ship to make the smallest complete improvement and verify it in context."
